@@ -1,0 +1,10 @@
+{
+  "name": "FITTRACK 100",
+  "short_name": "FITTRACK",
+  "description": "Your personal 100-day fitness tracker",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10130e",
+  "theme_color": "#10130e",
+  "icons": []
+}
